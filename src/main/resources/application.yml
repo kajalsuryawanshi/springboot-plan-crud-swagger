@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: spring_plan_api
+  datasource:
+    url: jdbc:mysql://localhost:3306/demo?useSSL=false&serverTimezone=UTC
+    username: root
+    password: ROOT
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+  mvc:
+    pathmatch:
+      matching-strategy: ant-path-matcher
+
+plan-api:
+  messages:
+    planSaveSucc: plan Saves succ
+    planSaveFail: plan save failed
+    planUpdatedSucc: plan updated succ
+    planUpdatedFail: plan updated fail
+    planDeleteSucc: plan delete succ
+    planDeleteFail: plan delete fail
+    planStatusChange: plan status change succ
+    planStatusChangeFail: plan status change failed
